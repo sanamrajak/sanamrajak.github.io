@@ -20,7 +20,7 @@ export default function Hero() {
               alt={profile.name}
               width={176}
               height={176}
-              className="object-cover w-full h-full"
+              className="object-cover object-top w-full h-full"
               priority
             />
           </div>
